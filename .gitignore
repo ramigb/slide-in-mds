@@ -1,0 +1,4 @@
+.DS_Store
+slides.json
+node_modules
+.env
