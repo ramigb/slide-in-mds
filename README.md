@@ -6,6 +6,16 @@ An AI-powered markdown presentation assistant that transforms your standard mark
 
 Slide in MDs acts as an orchestrator for AI CLI tools (like Claude Code, Gemini CLI, or Codex CLI). It reads your markdown notes and metadata, instructs an LLM to generate styled HTML presentations based on your configurations, and automatically opens the final animated presentation in your browser.
 
+## 🤖 Agent Skill Usage (New)
+
+Slide in MDs can now be used as an Agent Skill for AI agents like Gemini CLI, Cursor, or Claude Code. By installing the provided `SKILL.md` file, you can instruct your favorite AI agent to generate your presentation directly!
+
+1. **Install the skill**: Copy the `SKILL.md` file from the repository root into your agent's skills directory. For Gemini CLI, this is typically `~/.gemini/skills/slide-in-mds/SKILL.md`.
+2. **Invoke the agent**: Run your agent in the folder containing your markdown slides (e.g., `data/decks/my-deck`).
+3. **Prompt the agent**: "Use the slide-in-mds skill to generate a presentation from the markdown files in this directory."
+
+The AI agent will parse your markdown files and directly output the `index.html` presentation in your workspace.
+
 ## 🛠️ Installation
 
 You can run this project locally, or directly via `npx` (if published or linked).
