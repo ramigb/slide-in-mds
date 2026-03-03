@@ -2,3 +2,5 @@
 slides.json
 node_modules
 .env
+dist/**
+data/**
